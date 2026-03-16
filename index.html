@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Portfolio</title>
+
+<style>
+    html{
+        scroll-behavior: smooth;
+    }
+a:hover{
+    background-color: cyan;
+}
+
+body{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+margin:0;
+text-transform: capitalize;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+width: 100px;
+transition: 250ms;
+margin: 0;
+padding: 10px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.card{
+background:lch(35.94% 29.35 277.48);
+padding:20px;
+margin:15px;
+border-radius:10px;
+display:inline-block;
+width:250px;
+backdrop-filter: blur(10px);
+}
+
+button{
+padding:20px 40px;
+border:none;
+
+border-radius:8px;
+background:#38bdf8;
+cursor:pointer;
+font-weight: 900;
+transition: 250ms;
+}
+button:active{
+    transform: scale(0.95);
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Omar Hmissi</h1>
+<p>Future Web Developer</p>
+<hr>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Hello, I'm Omar. I learn HTML, CSS and JavaScript and build websites. </p>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="card">
+<h3>HTML</h3>
+<p>Building website structure</p>
+</div>
+<div class="card">
+    <h3>Python</h3>
+    <p>data structures and bases</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Design and layouts</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Website interactivity</p>
+</div>
+
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+
+<div class="card">
+<h3>Calculer Moyenne Bac Principal</h3>
+<a href="https://omarhmissi7.github.io/Calculer_Moyenne_Bac_Principal/"><button>VIEW</button></a>
+</div>
+
+<div class="card">
+<h3>Random Number Generator</h3>
+<p>Generate numbers between 1000 and 9999.</p>
+</div>
+
+<div class="card">
+<h3>Quotes Website</h3>
+<p>Shows random quotes.</p>
+</div>
+<div class="card">
+<h3 style="text-transform: capitalize;">calculer moyenne 2emes annees secondaire</h3>
+<a href="https://omarhmissi7.github.io/Calculer_Moyenne_2eme_Annees_Secondaire/"><button>GO TO LINK</button></a>
+</div>
+<div class="card">
+    <h3 style="text-transform: capitalize;">math quiz</h3>
+    <a href="https://omarhmissi7.github.io/Math_Quiz/"><button>VIEW</button></a>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+
+<p>Email: omarhmissi33@gmail.com</p>
+<p>Tel : +21622420433</p>
+<p>visit my intsagram profile :</p>
+<a href="https://www.instagram.com/__omarrr___hmeesy?igsh=MW94ZGYybmE2NHl0eA=="><button>GO</button></a>
+<br><br>
+<button onclick="alert('Thanks for visiting!')">
+Say Hello
+</button>
+
+</section>
+
+<footer>
+<p>© 2026 Omar Hmissi</p>
+</footer>
+
+</body>
+</html>
